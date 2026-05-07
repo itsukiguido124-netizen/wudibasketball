@@ -1,0 +1,10 @@
+__pycache__/
+.venv/
+*.mp4
+*.avi
+*.mov
+student_results.csv
+temp/
+.DS_Store
+data/
+models/
